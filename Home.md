@@ -9,7 +9,7 @@ Este projeto tem como objetivo modelar e desenvolver um site de prestação de s
 
 ***
 
-![diagrama-pagamento](https://github.com/user-attachments/assets/409d0640-944b-44f2-81c7-ee25e6d16d1f)
+![diagrama-pagamento](https://github.com/user-attachments/assets/fb90222f-5cbd-4630-a234-f12c7ef26aef)
 
 ***
 
