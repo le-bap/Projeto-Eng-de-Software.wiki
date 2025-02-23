@@ -14,7 +14,7 @@ Este projeto tem como objetivo modelar e desenvolver um site de prestação de s
 ***
 
 # Processo de Pagamento
-#### Este processo modela como funciona o pagamento a partir da contratação. O site cobra uma taxa do cliente assim que a contratação é feita, juntamente com metade do valor do serviço. A outra metade deve ser paga após o serviço ser feito. Assim, o cliente escolhe e insere as informações de pagamento, que depois é enviado para o sistema # CONTINUAR
+#### Este processo modela como funciona o pagamento a partir da contratação. O site cobra uma taxa do cliente assim que a contratação é feita, juntamente com uma parte do valor do serviço. A outra deve ser paga após o serviço ser feito. Assim, o cliente escolhe e insere as informações de pagamento, que depois é enviado para o sistema # CONTINUAR
 ![diagrama-pagamento](https://github.com/user-attachments/assets/1b8fb837-c1da-4699-a6b1-80cadc5c0bb7)
 
 ***
