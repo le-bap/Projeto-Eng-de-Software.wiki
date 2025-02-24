@@ -1,4 +1,10 @@
-### Este projeto tem como objetivo modelar e desenvolver um site de prestação de serviços. Para isso, o usuário deve se cadastrar ou como cliente ou como prestador. Além disso, há quatro processos modelados abaixo a partir dos diagramas BPMN:
+# Introdução
+
+### Este projeto tem como objetivo modelar e desenvolver um site de prestação de serviços, conectando clientes a profissionais. A plataforma permitirá que os usuários se cadastrem como clientes, para contratar serviços, ou como prestadores, para oferecer seus trabalhos.
+
+### Escolhemos este tema porque acreditamos que, atualmente, uma plataforma que conecte clientes a profissionais torna o processo mais prático e acessível. Além disso, buscamos adotar processos ágeis para estruturar o site, facilitando a busca por soluções para os problemas dos clientes.
+
+### Para organizar o funcionamento do sistema, modelamos quatro processos principais utilizando diagramas BPMN:
 
 # Processo de Cadastro de Prestadores e Clientes
 ### Este processo acontece quando um usuário deseja utilizar os serviços do site, tanto como um cliente quanto um prestador. Para isso, este deve inserir suas informações e enviá-las para o sistema, que julgará se o registro é válido. Caso seja, irá submete-lo no banco de dados. Alèm disso, caso o registro não for aprovado, o sistema retorna para a página de cadastro e o usuário terá que se cadastrar novamente.
@@ -27,3 +33,10 @@
 ### O prestador recebe uma notificação informando que foi avaliado. Isso possibilita que ele acompanhe seu desempenho e utilize os comentários recebidos para aprimorar seus serviços.
 ![diagrama-avaliacao](https://github.com/user-attachments/assets/3965ae1a-36ba-424f-9934-7a76febe3d4a)
 
+# Conclusão
+
+### O desenvolvimento deste projeto permitiu a modelagem de um site de prestação de serviços eficiente, conectando clientes a profissionais de maneira prática e organizada. Através da estruturação dos processos utilizando BPMN, conseguimos detalhar o fluxo de interações entre os usuários e o sistema, os atores do processo e as tarefas. 
+
+### A implementação de processos ágeis foi essencial para tornar a plataforma intuitiva e funcional, facilitando a contratação de serviços e proporcionando uma melhor experiência para os usuários. Além disso, a modelagem contribuiu para a confiabilidade do sistema, permitindo que tanto clientes quanto prestadores se beneficiem de um ambiente bem planejado.
+
+### Por fim, este projeto reforça a importância da modelagem de processos de negócio na criação de soluções digitais eficientes, demonstrando como um planejamento bem definido impacta diretamente a qualidade e o sucesso do projeto.
