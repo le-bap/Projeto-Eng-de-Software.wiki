@@ -1,3 +1,5 @@
+# SOS Conecta
+
 # Introdução
 
 ### Este projeto tem como objetivo modelar e desenvolver um site de prestação de serviços, conectando clientes a profissionais. A plataforma permitirá que os usuários se cadastrem como clientes, para contratar serviços, ou como prestadores, para oferecer seus trabalhos.
