@@ -23,7 +23,9 @@
 
 # Processo de Pagamento
 ### Este processo modela como funciona o pagamento a partir da contratação. O site cobra uma taxa do cliente assim que a contratação é feita, juntamente com uma parte do valor do serviço. A outra deve ser paga após o serviço ser feito. Assim, o cliente escolhe e insere as informações de pagamento, que depois é enviado para o sistema. Após o cliente inserir as informações de pagamento, o sistema recebe a solicitação e processa os dados enviados. Em seguida, as informações são carregadas e enviadas para um processador de pagamento, que verifica a aprovação da transação. Se a transação for aprovada, o cliente recebe uma confirmação e o prestador do serviço é notificado sobre o pagamento realizado. Assim, o prestador recebe o pagamento e o processo é finalizado. Caso for negada, o cliente pode escolher outra forma de pagamento ou corrigir algum possível erro de dados.
-![diagrama-pagamento](https://github.com/user-attachments/assets/1b8fb837-c1da-4699-a6b1-80cadc5c0bb7)
+
+![pagamento](https://github.com/user-attachments/assets/bb1b9e9e-c476-4867-a668-8c1f57372ad9)
+
 
 ***
 
