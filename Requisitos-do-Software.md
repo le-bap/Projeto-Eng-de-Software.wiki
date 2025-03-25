@@ -15,7 +15,7 @@ Processadores de pagamento: entidades responsáveis por esse processo
 
 ## Técnica de coleta de requisitos
 
-A técnica utilizada para elencar os requisitos foi o questionário, pois este método facilita a coleta de informações claras e objetivas, já que através de perguntas específicas fica mais fácil de entender o que é mais importante para os usuários e stakeholders.
+A técnica utilizada para elencar os requisitos foi o questionário, pois este método facilita a coleta de informações claras e objetivas, já que através de perguntas específicas fica mais fácil de entender o que é mais importante para os usuários e stakeholders. Além disso, as pessoas envolvidas são dispersas, ou seja várias opiniões são esploradas, assim tendo uma visão mais ampla dos requisitos.
 
 ## Requisitos Funcionais
 
@@ -116,6 +116,106 @@ RNF13: O sistema deve ser capaz de crescer facilmente em termos de capacidade de
 RNF14: O sistema deve ter integração com APIs externas para a parte de pagamentos.
 
 ## Regras de negócio 
+
+#### Cadastro:
+
+RF01: O sistema deve permitir que clientes e prestadores se cadastrem
+
+Regra de negócio 01: Apenas usuários cadastrados podem contratar ou oferecer serviços.
+
+RF02: O sistema deve permitir que os prestadores cadastrem seus serviços
+
+RN02 – Somente prestadores cadastrados e validados podem oferecer serviços.
+
+RF03: O software deve validar as informações de cadastro do cliente em relação ao nome, email e senha.
+
+RN03 – O cadastro do cliente deve conter informações válidas e verificáveis.
+
+RF04: O sistema deve validar se o serviço cadastrado está em alguma categoria e não possui erros FALTA NO DIAGRAMA.
+
+RN04 – Todo serviço deve pertencer a uma categoria válida e seguir as diretrizes da plataforma.
+
+#### Contratação:
+
+RF05: O sistema deve mostrar as categorias de serviços
+
+RN05 – Todos os serviços disponíveis devem estar organizados em categorias definidas pela plataforma.
+
+RF06: O sistema deve ter um campo de pesquisa de serviços
+
+RN06 – O cliente pode buscar prestadores por categoria, localização e avaliações.
+
+RF07: O software deve apresentar uma lista de prestadores de serviços relevantes com base na pesquisa ou categoria
+
+RN07 – A plataforma deve exibir os prestadores mais relevantes para a pesquisa do cliente, considerando avaliações e disponibilidade.
+
+RF08: O cliente deve poder contratar um serviço
+
+RN08 – Apenas usuários cadastrados podem contratar serviços.
+
+RF09: O sistema deve permitir a visualização de detalhes do serviço e das avaliações do prestador
+
+RN09 – O cliente tem o direito de acessar informações detalhadas sobre o serviço e as avaliações do prestador antes da contratação.
+
+RF10: O sistema deve permitir que haja um chat de interação entre o cliente e o prestador
+
+RN10 – A comunicação entre cliente e prestador deve ser feita exclusivamente pelo chat interno da plataforma.
+
+#### Pagamento:
+
+RF11: O sistema deve permitir que o prestador informe o valor do serviço para o site
+
+RN11 – O prestador tem autonomia para definir o valor do serviço dentro dos limites estabelecidos pela plataforma.
+
+RF12: O sistema deve permitir que o cliente faça o pagamento da taxa, junto com o serviço realizado
+
+RN12 – O cliente deve efetuar o pagamento da taxa da plataforma no momento da contratação.
+
+RF13: O sistema deve gerar um código para o cliente fornecer para o prestador, somente se ele tiver realizado o serviço
+
+RN13 – O pagamento ao prestador só será liberado após a confirmação do cliente por meio de um código único.
+
+RF14: O sistema deve permitir que o prestador receba este código de confirmação
+
+RN14 – O prestador deve inserir o código de confirmação no sistema para validar a conclusão do serviço.
+
+RF15: O sistema deve liberar o pagamento para o prestador somente se o código estiver correto
+
+RN15 – O pagamento ao prestador será efetuado somente após a validação do código correto.
+
+RF16: O sistema deve reembolsar o cliente caso o prestador de serviço não apareça
+
+RN16 – O cliente tem direito ao reembolso integral caso o prestador não compareça ao serviço.
+
+RF17: O sistema deve permitir que o cliente cadastre diferentes cartões
+
+RN17 – O cliente pode armazenar múltiplos métodos de pagamento para facilitar futuras transações.
+
+RF18: O sistema deve permitir que o cliente pague por PIX, boleto bancário ou cartão.
+
+RN18 – Os pagamentos devem ser processados por meios autorizados e seguros.
+
+#### Avaliação:
+
+RF19: O cliente deve ser capaz de avaliar o prestador
+
+RN19 – Somente clientes que concluíram um serviço podem avaliar o prestador.
+
+RF20: O sistema deve atualizar a avaliação de um prestador quando receber um novo feedback
+
+RN20 – As avaliações dos prestadores devem ser atualizadas em tempo real conforme novos feedbacks são recebidos.
+
+RF21: O sistema deve calcular e exibir a média de avaliações de cada prestador
+
+RN21 – A média de avaliações dos prestadores deve ser calculada com base nas avaliações verificadas dos clientes.
+
+RF22: O sistema deve mandar uma notificação para o prestador de serviço quando receber uma avaliação
+
+RN22 – O prestador deve ser notificado sempre que receber uma nova avaliação.
+
+RF23: O sistema deve enviar notificações pela plataforma quando houver o status de um serviço ou de uma transação  FALTA NO DIAGRAMA
+
+RN23 – O usuário deve receber notificações sobre mudanças no status do serviço contratado ou transações realizadas.
 
 ## Interfaces gráficas
 
