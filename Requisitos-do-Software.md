@@ -4,6 +4,15 @@
 
 ## Stakeholders
 
+Clientes interessados em achar uma pessoa para resolver algum problema
+
+Prestadores de serviço que desejam expor seus serviços
+
+Equipe de Suporte
+
+Processadores de pagamento: entidades responsáveis por esse processo
+
+
 ## Técnica de coleta de requisitos
 
 A técnica utilizada para elencar os requisitos foi o questionário, pois este método facilita a coleta de informações claras e objetivas, já que através de perguntas específicas fica mais fácil de entender o que é mais importante para os usuários e stakeholders.
