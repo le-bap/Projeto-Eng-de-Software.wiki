@@ -1,6 +1,8 @@
 # Requisitos de Software e Protótipos
 
 ## Modelo de processo de software
+Modelo escolhido: SCRUM
+Foi decidido adotar o SCRUM por conta da sua facilidade de adaptação às mudanças solicitadas pelos clientes e da estratégia de desenvolvimento baseada em sprints, que garante o progresso contínuo do projeto. Além disso, a divisão clara de papéis entre Product Owner, Scrum Master e Equipe de Desenvolvimento permite que todos os integrantes compreendam suas responsabilidades, contribuindo para uma organização mais eficiente do projeto. As reuniões diárias e a atualização constante do Sprint Backlog também favorecem uma melhor supervisão e acompanhamento do andamento do projeto, possibilitando ajustes rápidos e melhorias contínuas ao longo do processo.
 
 ## Stakeholders
 
@@ -143,7 +145,7 @@ Regra de negócio 05: Todos os serviços disponíveis devem estar organizados em
 
 RF06: O sistema deve ter um campo de pesquisa de serviços
 
-Regra de negócio 06: O cliente pode buscar prestadores por categoria, localização e avaliações.
+Regra de negócio 06: O cliente pode buscar prestadores por categoria.
 
 RF07: O software deve apresentar uma lista de prestadores de serviços relevantes com base na pesquisa ou categoria
 
