@@ -11,14 +11,15 @@
 # Processo de Cadastro de Prestadores e Clientes
 ### Este processo acontece quando um usuário deseja utilizar os serviços do site, tanto como um cliente quanto um prestador. Para isso, este deve inserir suas informações e enviá-las para o sistema, que julgará se o registro é válido. Caso seja, irá submete-lo no banco de dados. Alèm disso, caso o registro não for aprovado, o sistema retorna para a página de cadastro e o usuário terá que se cadastrar novamente.
 
-![diagrama-cadastro](https://github.com/user-attachments/assets/6149b82f-9dc2-49f3-9dcb-40bf13e87568)
+![diagrama-cadastro](https://github.com/user-attachments/assets/88df747e-64e5-4143-8416-ce3d8e227551)
+
+
 
 ***
 
 # Processo de Contratar um Serviço
 ### Este processo descreve como ocorre a contratação de um serviço. Primeiramente, o cliente seleciona o prestador que considera mais adequado para resolver seu problema e solicita sua contratação. O sistema então recebe a solicitação e a envia ao prestador para verificar sua disponibilidade. Caso o prestador aceite, o agendamento é confirmado. Se o prestador não estiver disponível, o cliente será orientado a selecionar um novo prestador.
-![diagrama-contratar](https://github.com/user-attachments/assets/6ba848db-84b5-4901-bcbd-19cd104f5f0d)
-
+![diagrama-contratar](https://github.com/user-attachments/assets/e463b279-36bb-4cd8-83fb-36f34184c416)
 ***
 
 # Processo de Pagamento
