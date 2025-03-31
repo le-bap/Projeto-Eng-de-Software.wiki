@@ -34,6 +34,8 @@ RF03: O software deve validar as informações de cadastro do cliente em relaç�
 
 RF04: O sistema deve validar se o serviço cadastrado está em alguma categoria e não possui erros FALTA NO DIAGRAMA.
 
+RF05: o sistema deve permitir que o cliente e o prestador loguem
+
 #### Contratação:
 
 RF05: O sistema deve mostrar as categorias de serviços
