@@ -32,6 +32,8 @@ RF02: O sistema deve permitir que os prestadores cadastrem seus serviços
 
 RF03: O software deve validar as informações de cadastro do cliente em relação ao nome, email e senha.
 
+RF03: O software deve validar as informações de cadastro do prestador em relação ao nome, email e senha, CPF, categoria e descrição do serviço.
+
 RF04: O sistema deve validar se o serviço cadastrado está em alguma categoria e não possui erros FALTA NO DIAGRAMA.
 
 RF05: o sistema deve permitir que o cliente e o prestador loguem
