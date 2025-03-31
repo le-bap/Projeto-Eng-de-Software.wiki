@@ -19,6 +19,9 @@ Processadores de pagamento: entidades responsáveis por esse processo
 
 A técnica utilizada para elencar os requisitos foi o questionário, pois este método facilita a coleta de informações claras e objetivas, já que através de perguntas específicas fica mais fácil de entender o que é mais importante para os usuários e stakeholders. Além disso, as pessoas envolvidas são dispersas, ou seja várias opiniões são esploradas, assim tendo uma visão mais ampla dos requisitos.
 
+Modelo de questionário: 
+https://docs.google.com/forms/d/e/1FAIpQLSdJxZ_mg2nh6MMJjdreLWd1ghxW-slQLgS0sA2ZNNoJTKBsPw/viewform?usp=header
+
 ## Requisitos Funcionais
 
 #### Cadastro:
