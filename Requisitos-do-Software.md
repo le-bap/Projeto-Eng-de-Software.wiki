@@ -138,7 +138,7 @@ Regra de negócio 03: O cadastro do cliente deve conter informações válidas e
 
 RF04: O sistema deve validar se o serviço cadastrado está em alguma categoria e não possui erros FALTA NO DIAGRAMA.
 
-Regra de negócio 04: Todo serviço deve pertencer a uma categoria válida e seguir as diretrizes da plataforma.
+Regra de negócio 04: O sistema deve validar se o serviço cadastrado pertence a uma categoria válida e se todas as informações estão corretas.
 
 #### Contratação:
 
@@ -158,7 +158,7 @@ RF08: O cliente deve poder contratar um serviço
 
 Regra de negócio 08: Apenas usuários cadastrados podem contratar serviços.
 
-RF09: O sistema deve permitir a visualização de detalhes do serviço e das avaliações do prestador
+RF09: O sistema deve permitir a visualização de detalhes do serviço e das avaliações do prestador.
 
 Regra de negócio 09: O cliente tem o direito de acessar informações detalhadas sobre o serviço e as avaliações do prestador antes da contratação.
 
@@ -174,7 +174,7 @@ Regra de negócio 11: O prestador tem autonomia para definir o valor do serviço
 
 RF12: O sistema deve permitir que o cliente faça o pagamento da taxa, junto com o serviço realizado
 
-Regra de negócio 12: O cliente deve efetuar o pagamento da taxa da plataforma no momento da contratação.
+Regra de negócio 12: O cliente deve efetuar o pagamento da taxa da plataforma e do serviço, no momento da contratação.
 
 RF13: O sistema deve gerar um código para o cliente fornecer para o prestador, somente se ele tiver realizado o serviço
 
@@ -192,9 +192,9 @@ RF16: O sistema deve reembolsar o cliente caso o prestador de serviço não apar
 
 Regra de negócio 16: O cliente tem direito ao reembolso integral caso o prestador não compareça ao serviço.
 
-RF17: O sistema deve permitir que o cliente cadastre diferentes cartões
+RF17: O sistema deve permitir que o cliente cadastre diferentes cartões.
 
-Regra de negócio 17: O cliente pode armazenar múltiplos métodos de pagamento para facilitar futuras transações.
+Regra de negócio 17: O cliente pode armazenar múltiplos métodos de pagamento para facilitar futuras transações (PIX, boleto bancário ou cartão).
 
 RF18: O sistema deve permitir que o cliente pague por PIX, boleto bancário ou cartão.
 
