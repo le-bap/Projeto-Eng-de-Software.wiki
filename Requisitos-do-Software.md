@@ -279,7 +279,7 @@ História de usuário 11: Como prestador, eu quero poder informar o valor do meu
  
 RF12: O sistema deve permitir que o cliente faça o pagamento da taxa, junto com o serviço realizado
 
-História de usuário 12: Como cliente, eu quero FALTOUUUUUUUUUUUUUUUUUUU
+História de usuário 12: Como cliente, eu quero poder pagar a taxa do serviço junto com o valor do serviço realizado, porque irá facilitar o processo de pagamento e não será necessário fazer transações separadas.
 
 RF13: O sistema deve gerar um código para o cliente fornecer para o prestador, somente se ele tiver realizado o serviço
 
