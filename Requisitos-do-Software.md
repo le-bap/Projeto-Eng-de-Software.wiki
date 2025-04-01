@@ -32,55 +32,55 @@ RF02: O sistema deve permitir que os prestadores cadastrem seus serviços
 
 RF03: O software deve validar as informações de cadastro do cliente em relação ao nome, email e senha.
 
-RF03: O software deve validar as informações de cadastro do prestador em relação ao nome, email e senha, CPF, categoria e descrição do serviço.
+RF04: O software deve validar as informações de cadastro do prestador em relação ao nome, email e senha, CPF, categoria e descrição do serviço.
 
-RF04: O sistema deve validar se o serviço cadastrado está em alguma categoria e não possui erros.
+RF05: O sistema deve validar se o serviço cadastrado está em alguma categoria e não possui erros.
 
-RF05: o sistema deve permitir que o cliente e o prestador loguem
+RF06: o sistema deve permitir que o cliente e o prestador loguem
 
 #### Contratação:
 
-RF05: O sistema deve mostrar as categorias de serviços
+RF07: O sistema deve mostrar as categorias de serviços
 
-RF06: O sistema deve ter um campo de pesquisa de serviços
+RF08: O sistema deve ter um campo de pesquisa de serviços
 
-RF07: O software deve apresentar uma lista de prestadores de serviços relevantes com base na pesquisa ou categoria
+RF09: O software deve apresentar uma lista de prestadores de serviços relevantes com base na pesquisa ou categoria
 
-RF08: O cliente deve poder contratar um serviço
+RF10: O cliente deve poder contratar um serviço
 
-RF09: O sistema deve permitir a visualização de detalhes do serviço e das avaliações do prestador
+RF11: O sistema deve permitir a visualização de detalhes do serviço e das avaliações do prestador
 
-RF10: O sistema deve permitir que haja um chat de interação entre o cliente e o prestador
+RF12: O sistema deve permitir que haja um chat de interação entre o cliente e o prestador
 
 #### Pagamento:
 
-RF11: O sistema deve permitir que o prestador informe o valor do serviço para o site
+RF13: O sistema deve permitir que o prestador informe o valor do serviço para o site
 
-RF12: O sistema deve permitir que o cliente faça o pagamento da taxa, junto com o serviço realizado
+RF14: O sistema deve permitir que o cliente faça o pagamento da taxa, junto com o serviço realizado
 
-RF13: O sistema deve gerar um código para o cliente fornecer para o prestador, somente se ele tiver realizado o serviço
+RF15: O sistema deve gerar um código para o cliente fornecer para o prestador
 
-RF14: O sistema deve permitir que o prestador receba este código de confirmação
+RF16: O sistema deve permitir que o prestador receba este código de confirmação
 
-RF15: O sistema deve liberar o pagamento para o prestador somente se o código estiver correto
+RF17: O sistema deve liberar o pagamento para o prestador somente se o código estiver correto
 
-RF16: O sistema deve reembolsar o cliente caso o prestador de serviço não apareça
+RF18: O sistema deve reembolsar o cliente caso o prestador de serviço não apareça
 
-RF17: O sistema deve permitir que o cliente cadastre diferentes cartões
+RF19: O sistema deve permitir que o cliente cadastre diferentes cartões
 
-RF18: O sistema deve permitir que o cliente pague por PIX, boleto bancário ou cartão.
+RF20: O sistema deve permitir que o cliente pague por PIX, boleto bancário ou cartão.
 
 #### Avaliação:
 
-RF19: O cliente deve ser capaz de avaliar o prestador
+RF21: O cliente deve ser capaz de avaliar o prestador
 
-RF20: O sistema deve atualizar a avaliação de um prestador quando receber um novo feedback
+RF22: O sistema deve atualizar a avaliação de um prestador quando receber um novo feedback
 
-RF21: O sistema deve calcular e exibir a média de avaliações de cada prestador
+RF23: O sistema deve calcular e exibir a média de avaliações de cada prestador
 
-RF22: O sistema deve mandar uma notificação para o prestador de serviço quando receber uma avaliação
+RF24: O sistema deve mandar uma notificação para o prestador de serviço quando receber uma avaliação
 
-RF23: O sistema deve enviar notificações pela plataforma quando houver o status de um serviço ou de uma transação.
+RF25: O sistema deve enviar notificações pela plataforma quando houver o status de um serviço ou de uma transação.
 
 ## Requisitos não funcionais 
 
@@ -90,7 +90,7 @@ RNF01: O tempo de resposta para o cadastro dos clientes, prestadores e serviços
 
 RNF02: O tempo de resposta de busca de um serviço deve ser menor que 2 segundos
 
-RNF03: O tempo de carregamento das páginas de pesquisa, cadastro, LOGIN (FALTA O DIAGRAMA) e avaliação deve ser de até 1 segundo
+RNF03: O tempo de carregamento das páginas de pesquisa, cadastro, login e avaliação deve ser de até 1 segundo
 
 RNF04: O sistema deve ser capaz de lidar com 1000 usuários simultâneos realizando buscas ou transações sem comprometer a performance  
 
@@ -156,7 +156,7 @@ Regra de negócio 06: O cliente pode buscar prestadores por categoria.
 
 RF07: O software deve apresentar uma lista de prestadores de serviços relevantes com base na pesquisa ou categoria
 
-Regra de negócio 07: A plataforma deve exibir os prestadores mais relevantes para a pesquisa do cliente, considerando avaliações e disponibilidade.
+Regra de negócio 07: A plataforma deve exibir os prestadores mais relevantes para a pesquisa do cliente, considerando avaliações.
 
 RF08: O cliente deve poder contratar um serviço
 
@@ -228,7 +228,7 @@ Regra de negócio 23: O usuário deve receber notificações sobre mudanças no 
 
 ## Interfaces gráficas
 
-### link para acessar as interfaces: https://www.figma.com/design/aWxF3FqVtjkNqtK5XZZgw6/Proj.-Sof.?node-id=0-1&t=5V9HIF5e95mYqe7Y-1
+link para acessar as interfaces: https://www.figma.com/design/aWxF3FqVtjkNqtK5XZZgw6/Proj.-Sof.?node-id=0-1&t=5V9HIF5e95mYqe7Y-1
 
 ## Histórias de usuário
 
