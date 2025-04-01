@@ -27,6 +27,12 @@
 
 ![pagamento](https://github.com/user-attachments/assets/7aed15e7-b472-4246-8fc1-616db141a529)
 
+***
+
+# Processo de Reembolso
+### 
+
+![image](https://github.com/user-attachments/assets/f0ffabc8-4e41-4fa2-a7ba-64bb0f54a268)
 
 
 ***
