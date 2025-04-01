@@ -34,7 +34,7 @@ RF03: O software deve validar as informações de cadastro do cliente em relaç�
 
 RF03: O software deve validar as informações de cadastro do prestador em relação ao nome, email e senha, CPF, categoria e descrição do serviço.
 
-RF04: O sistema deve validar se o serviço cadastrado está em alguma categoria e não possui erros FALTA NO DIAGRAMA.
+RF04: O sistema deve validar se o serviço cadastrado está em alguma categoria e não possui erros.
 
 RF05: o sistema deve permitir que o cliente e o prestador loguem
 
@@ -80,7 +80,7 @@ RF21: O sistema deve calcular e exibir a média de avaliações de cada prestado
 
 RF22: O sistema deve mandar uma notificação para o prestador de serviço quando receber uma avaliação
 
-RF23: O sistema deve enviar notificações pela plataforma quando houver o status de um serviço ou de uma transação  FALTA NO DIAGRAMA
+RF23: O sistema deve enviar notificações pela plataforma quando houver o status de um serviço ou de uma transação.
 
 ## Requisitos não funcionais 
 
@@ -140,7 +140,7 @@ RF03: O software deve validar as informações de cadastro do cliente em relaç�
 
 Regra de negócio 03: O cadastro do cliente deve conter informações válidas e verificáveis.
 
-RF04: O sistema deve validar se o serviço cadastrado está em alguma categoria e não possui erros FALTA NO DIAGRAMA.
+RF04: O sistema deve validar se o serviço cadastrado está em alguma categoria e não possui erros.
 
 Regra de negócio 04: O sistema deve validar se o serviço cadastrado pertence a uma categoria válida e se todas as informações estão corretas.
 
@@ -222,11 +222,13 @@ RF22: O sistema deve mandar uma notificação para o prestador de serviço quand
 
 Regra de negócio 22: O prestador deve ser notificado sempre que receber uma nova avaliação.
 
-RF23: O sistema deve enviar notificações pela plataforma quando houver o status de um serviço ou de uma transação  FALTA NO DIAGRAMA
+RF23: O sistema deve enviar notificações pela plataforma quando houver o status de um serviço ou de uma transação  
 
 Regra de negócio 23: O usuário deve receber notificações sobre mudanças no status do serviço contratado ou transações realizadas.
 
 ## Interfaces gráficas
+
+### link para acessar as interfaces: https://www.figma.com/design/aWxF3FqVtjkNqtK5XZZgw6/Proj.-Sof.?node-id=0-1&t=5V9HIF5e95mYqe7Y-1
 
 ## Histórias de usuário
 
@@ -244,7 +246,7 @@ RF03: O software deve validar as informações de cadastro do cliente em relaç�
 
 História de usuário 03: Como cliente ou prestador, eu quero que o sistema valide minhas informações (nome, e-mail e senha) ao me cadastrar porque quero garantir que estou fornecendo dados corretos e seguros.
 
-RF04: O sistema deve validar se o serviço cadastrado está em alguma categoria e não possui erros FALTA NO DIAGRAMA.
+RF04: O sistema deve validar se o serviço cadastrado está em alguma categoria e não possui erros.
 
 História de usuário 04: Como prestador, eu quero que meu serviços sejam cadastrados em categorias válidas e sem erros porque preciso que meus serviços estejam visíveis e categorizados corretamente.
 
@@ -327,7 +329,7 @@ RF22: O sistema deve mandar uma notificação para o prestador de serviço quand
 
 História de usuário 22: Como prestador de serviços, eu quero ser notificado sempre que receber uma nova avaliação de um cliente porque desejo acompanhar o feedback e melhorar meu serviço.
 
-RF23: O sistema deve enviar notificações pela plataforma quando houver o status de um serviço ou de uma transação  FALTA NO DIAGRAMA
+RF23: O sistema deve enviar notificações pela plataforma quando houver o status de um serviço ou de uma transação
 
 História de usuário 23: Como cliente ou prestador, quero receber notificações sobre o status do serviço ou transação, porque desejo acompanhar o andamento e estar sempre informado sobre o processo.
 
