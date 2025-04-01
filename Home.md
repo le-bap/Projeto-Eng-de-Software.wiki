@@ -6,7 +6,7 @@
 
 ### Escolhemos este tema porque acreditamos que, atualmente, uma plataforma que conecte clientes a profissionais torna o processo mais prático e acessível. Além disso, buscamos adotar processos ágeis para estruturar o site, facilitando a busca por soluções para os problemas dos clientes.
 
-### Para organizar o funcionamento do sistema, modelamos quatro processos principais utilizando diagramas BPMN:
+### Para organizar o funcionamento do sistema, modelamos processos principais utilizando diagramas BPMN:
 
 # Processo de Cadastro de Prestadores e Clientes
 ### Este processo acontece quando um usuário deseja utilizar os serviços do site, tanto como um cliente quanto um prestador. Para isso, este deve inserir suas informações e enviá-las para o sistema, que julgará se o registro é válido. Caso seja, irá submete-lo no banco de dados. Alèm disso, caso o registro não for aprovado, o sistema retorna para a página de cadastro e o usuário terá que se cadastrar novamente.
@@ -25,7 +25,8 @@
 # Processo de Pagamento
 ### Este processo modela como funciona o pagamento a partir da contratação. O site cobra uma taxa do cliente assim que a contratação é feita, juntamente com o valor do serviço. Assim, o cliente escolhe e insere as informações de pagamento, que depois é enviado para o sistema. Após o cliente inserir as informações de pagamento, o sistema recebe a solicitação e processa os dados enviados. Em seguida, as informações são carregadas e enviadas para um processador de pagamento, que verifica a aprovação da transação. Se a transação for aprovada, o cliente recebe uma confirmação e o prestador do serviço é notificado sobre o pagamento realizado. Assim, o prestador recebe o pagamento somente após o cliente confirmar que o serviço for feito e o processo é finalizado. Caso for negada, o cliente pode escolher outra forma de pagamento ou corrigir algum possível erro de dados.
 
-![pagamento](https://github.com/user-attachments/assets/bb1b9e9e-c476-4867-a668-8c1f57372ad9)
+![pagamento](https://github.com/user-attachments/assets/7aed15e7-b472-4246-8fc1-616db141a529)
+
 
 
 ***
@@ -36,7 +37,8 @@
 ### Ao enviar a avaliação, o sistema registra as informações e atualiza o histórico de feedbacks do prestador de serviço. Dessa forma, as avaliações ajudam outros usuários a escolherem os profissionais mais bem avaliados do site.
 
 ### O prestador recebe uma notificação informando que foi avaliado. Isso possibilita que ele acompanhe seu desempenho e utilize os comentários recebidos para aprimorar seus serviços.
-![diagrama-avaliacao](https://github.com/user-attachments/assets/3965ae1a-36ba-424f-9934-7a76febe3d4a)
+![diagrama-avaliacao](https://github.com/user-attachments/assets/0dc7e2c2-8e44-4d90-96c4-6f26f3ecd8c4)
+
 
 # Conclusão
 
