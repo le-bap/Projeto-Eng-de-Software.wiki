@@ -34,9 +34,9 @@
 
 ### O sistema processa o pedido e exibe uma tela de confirmação, informando que a solicitação foi enviada e permitindo que o cliente acompanhe o andamento.
 
-### Enquanto isso, o prestador de serviço deve inserir o código fornecido pelo cliente para confirmar que o serviço foi realizado. O sistema avalia essa informação e determina se o reembolso será aprovado ou recusado.
+### O prestador de serviço inseriu ou não o código fornecido pelo cliente para confirmar que o serviço foi realizado. O sistema avalia essa informação e determina se o reembolso será aprovado ou recusado.
 
-### Se o código do prestador for enviado corretamente, o reembolso é recusado e o cliente é informado. Caso contrário, o sistema aprova o reembolso e exibe a tela correspondente.
+### Se o código do prestador tiver sido enviado corretamente, o reembolso é recusado e o cliente é informado. Caso contrário, o sistema aprova o reembolso e exibe a tela correspondente.
 
 ![image](https://github.com/user-attachments/assets/f0ffabc8-4e41-4fa2-a7ba-64bb0f54a268)
 
