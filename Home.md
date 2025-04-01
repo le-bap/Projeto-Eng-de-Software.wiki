@@ -18,7 +18,7 @@
 ***
 
 # Processo de Contratar um Serviço
-### Este processo descreve como ocorre a contratação de um serviço. Primeiramente, o cliente seleciona o prestador que considera mais adequado para resolver seu problema e solicita sua contratação. O sistema então recebe a solicitação e a envia ao prestador para verificar sua disponibilidade. Caso o prestador aceite, o agendamento é confirmado. Se o prestador não estiver disponível, o cliente será orientado a selecionar um novo prestador.
+### Este processo descreve como ocorre a contratação de um serviço. Primeiramente, o cliente seleciona o prestador que considera mais adequado para resolver seu problema e solicita sua contratação. O sistema então recebe a solicitação e abre um chat para que o prestador e o cliente combinem o valor e a data do serviço. Após combinarem a data e o valor, uma tela é exibida ao prestador para que ele coloque as informações, e o cliente proceda com o pagamento.
 ![diagrama-contratar](https://github.com/user-attachments/assets/e463b279-36bb-4cd8-83fb-36f34184c416)
 ***
 
