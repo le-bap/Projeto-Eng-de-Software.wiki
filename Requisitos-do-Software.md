@@ -224,7 +224,7 @@ Regra de negócio 22: O prestador deve ser notificado sempre que receber uma nov
 
 RF23: O sistema deve enviar notificações pela plataforma quando houver o status de um serviço ou de uma transação  
 
-Regra de negócio 23: O usuário deve receber notificações sobre mudanças no status do serviço contratado ou transações realizadas.
+Regra de negócio 23: O prestador deve receber notificações sobre mudanças no status do serviço contratado ou transações realizadas.
 
 ## Interfaces gráficas
 
