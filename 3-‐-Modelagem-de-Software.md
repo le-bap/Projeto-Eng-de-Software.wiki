@@ -29,7 +29,12 @@
 
 ## Diagramas de casos de uso:
 
+
 ## Especificação dos casos de uso:
+
+### Especifição UC01 - Cadastrar conta
+![image](https://github.com/user-attachments/assets/8d44a34b-0bd0-4345-8e64-717391bf1ce0)
+
 
 ## Modelo conceitual:
 
