@@ -36,6 +36,10 @@
 ![image](https://github.com/user-attachments/assets/8d44a34b-0bd0-4345-8e64-717391bf1ce0)
 
 
-## Modelo conceitual:
+![image](https://github.com/user-attachments/assets/bf1eea71-bda9-4108-88a7-66a6d1029f86)
+
+
+## Modelo concei
+
 
 ## Classes de domínio:
