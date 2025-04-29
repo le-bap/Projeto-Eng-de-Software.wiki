@@ -29,17 +29,26 @@
 
 ## Diagramas de casos de uso:
 
+![image](https://github.com/user-attachments/assets/681f21c6-33d2-4fd0-a54c-f99a91a3653b)
 
 ## Especificação dos casos de uso:
 
 ### Especifição UC01 - Cadastrar conta
-![image](https://github.com/user-attachments/assets/8d44a34b-0bd0-4345-8e64-717391bf1ce0)
+![image](https://github.com/user-attachments/assets/5a10ad70-fe49-46c0-821e-a1092f5db19b)
+
+### Especifição UC02 - Contratar serviço
+![image](https://github.com/user-attachments/assets/484c0ca6-56f1-4cf2-99e7-ef1f06e89d7b)
+
+### Especifição UC03 - Efetuar pagamento
+![image](https://github.com/user-attachments/assets/1d5f30dd-2533-41da-a8c9-c10d73dcbf7e)
+
+### Especifição UC04 - Avaliar serviço
+
+### Especifição UC05 - Solicitar reembolso
+
+## Modelo conceitual e descrição das classes de domínio
+
+![image](https://github.com/user-attachments/assets/67669d52-ecfb-466a-8a35-b4a4f0648edc)
 
 
-![image](https://github.com/user-attachments/assets/bf1eea71-bda9-4108-88a7-66a6d1029f86)
 
-
-## Modelo concei
-
-
-## Classes de domínio:
