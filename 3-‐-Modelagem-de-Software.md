@@ -40,14 +40,17 @@
 ![image](https://github.com/user-attachments/assets/484c0ca6-56f1-4cf2-99e7-ef1f06e89d7b)
 
 ### Especifição UC03 - Efetuar pagamento
-![image](https://github.com/user-attachments/assets/1d5f30dd-2533-41da-a8c9-c10d73dcbf7e)
+![image](https://github.com/user-attachments/assets/39186c68-e461-4824-b682-e57c06ce1c1f)
+![image](https://github.com/user-attachments/assets/a03805f1-c18f-4848-8ff8-eb2a8d4a6dfc)
+![image](https://github.com/user-attachments/assets/8db8a512-a85b-4468-8fab-252ea781bf41)
 
 ### Especifição UC04 - Avaliar serviço
+![image](https://github.com/user-attachments/assets/d51879f2-62d9-4a97-88c8-a976050d1845)
 
 ### Especifição UC05 - Solicitar reembolso
+![image](https://github.com/user-attachments/assets/be25b530-c6be-4415-b611-a2c7bc6fa1a3)
 
 ## Modelo conceitual e descrição das classes de domínio
-
 ![image](https://github.com/user-attachments/assets/67669d52-ecfb-466a-8a35-b4a4f0648edc)
 
 
