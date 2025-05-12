@@ -14,3 +14,37 @@ Um dos maiores benefícios dessa separação é que cada camada pode ser desenvo
 
 
 # Requisitos Não Funcionais
+
+## Performance (RNF01 a RNF04)
+--> A separação clara entre a lógica de aplicação e a camada de dados permite respostas mais rápidas.
+
+--> O uso de controladores e serviços especializados reduz erros e melhora o tempo de resposta.
+
+--> A escalabilidade da arquitetura permite lidar com alta carga de usuários simultâneos.
+
+## Segurança (RNF05 a RNF07)
+
+--> A autenticação está centralizada no LoginController, que valida credenciais e fornece o acesso ao usuario.
+
+--> Dados sensíveis são tratados exclusivamente na camada de dados, com criptografia.
+
+--> O isolamento entre as camadas dificulta ataques diretos à base de dados e facilita a implementação de validações.
+
+## Disponibilidade (RNF08, RNF09)
+
+--> A arquitetura modular facilita manutenções rápidas sem afetar outras partes do sistema.
+
+--> Em caso de falhas, componentes isolados podem ser reiniciados sem derrubar toda a aplicação.
+
+## Usabilidade (RNF10 a RNF12)
+
+--> A camada de apresentação foi pensada para ser responsiva e adaptável a diferentes dispositivos.
+
+--> A separação da lógica de interface da lógica de negócios permite mensagens de feedback rápidas e confiáveis.
+
+## Operacional e Interoperabilidade (RNF13, RNF14)
+
+--> A arquitetura em camadas permite escalar horizontalmente com adição de novos serviços ou bancos.
+
+--> A integração com APIs externas (como sistemas de pagamento) é realizada por serviços específicos da camada de aplicação, facilitando manutenção e testes.
+
