@@ -26,7 +26,7 @@ Um dos maiores benefícios dessa separação é que cada camada pode ser desenvo
 
 --> A autenticação está centralizada no LoginController, que valida credenciais e fornece o acesso ao usuario.
 
---> Dados sensíveis são tratados exclusivamente na camada de dados, com criptografia.
+--> Informações críticas como senhas e dados de pagamento são armazenadas criptografadas e manipuladas apenas na camada de dados, reduzindo o risco de vazamento.
 
 --> O isolamento entre as camadas dificulta ataques diretos à base de dados e facilita a implementação de validações.
 
@@ -44,7 +44,7 @@ Um dos maiores benefícios dessa separação é que cada camada pode ser desenvo
 
 ## Operacional e Interoperabilidade (RNF13, RNF14)
 
---> A arquitetura em camadas permite escalar horizontalmente com adição de novos serviços ou bancos.
+--> A arquitetura em três camadas permite que o sistema seja escalado tanto vertical quanto horizontalmente, aumentando a capacidade de processamento e armazenamento conforme a base de usuários cresce.
 
 --> A integração com APIs externas (como sistemas de pagamento) é realizada por serviços específicos da camada de aplicação, facilitando manutenção e testes.
 
