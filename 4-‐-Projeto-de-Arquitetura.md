@@ -10,8 +10,14 @@ Optamos pelo MVC porque ele nos ajuda a separar bem as responsabilidades dentro 
 Além disso, adotamos a arquitetura em três camadas — apresentação, aplicação e dados — porque ela oferece uma estrutura mais sólida e organizada para o sistema. Cada camada tem um papel bem definido: a camada de apresentação cuida da interação com o usuário, a de aplicação lida com a lógica e os processos do sistema, e a de dados é responsável por armazenar e recuperar as informações.
 
 Um dos maiores benefícios dessa separação é que cada camada pode ser desenvolvida de forma independente, com equipes diferentes trabalhando em paralelo, cada uma focada na sua especialidade. Isso agiliza o desenvolvimento, melhora a comunicação entre as partes do sistema e torna o projeto mais escalável e fácil de manter ao longo do tempo.
+
 # Projeto de Arquitetura 
 
+## Arquitetura 3 camadas
+
+![3camadas](https://github.com/user-attachments/assets/338c3d6c-946f-4c9b-becc-53d80269ef64)
+
+## MVC - ModelViewController
 
 # Requisitos Não Funcionais
 
