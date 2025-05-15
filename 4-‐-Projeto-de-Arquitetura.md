@@ -17,9 +17,9 @@ Um dos maiores benefícios dessa separação é que cada camada pode ser desenvo
 
 ![3camadas](https://github.com/user-attachments/assets/338c3d6c-946f-4c9b-becc-53d80269ef64)
 
-![MVC](https://github.com/user-attachments/assets/e16b9b96-b882-4f21-9efd-24989cce78b7)
-
 ## MVC - ModelViewController
+
+![MVC](https://github.com/user-attachments/assets/e16b9b96-b882-4f21-9efd-24989cce78b7)
 
 # Requisitos Não Funcionais
 
