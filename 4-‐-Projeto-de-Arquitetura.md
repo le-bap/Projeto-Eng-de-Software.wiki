@@ -15,7 +15,7 @@ Um dos maiores benefícios dessa separação é que cada camada pode ser desenvo
 
 ## Arquitetura 3 camadas
 
-![3camadas](https://github.com/user-attachments/assets/338c3d6c-946f-4c9b-becc-53d80269ef64)
+![3camadas](https://github.com/user-attachments/assets/93a1f98d-4bb4-4b4c-b394-6092a477b009)
 
 ## MVC - ModelViewController
 
